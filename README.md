@@ -151,3 +151,7 @@ This is a Phase 1 product prototype. It does not claim validated near-miss predi
 ## Repository rules
 
 Never commit raw CCTV recordings, personal data, incident images from real workplaces, model weights without permission, `.env` files, or API keys.
+
+## Verified scope and remaining work
+
+See [REPOSITORY_STATUS.md](REPOSITORY_STATUS.md) for reproduction commands and acceptance boundaries.
